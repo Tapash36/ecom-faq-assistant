@@ -119,7 +119,7 @@ http://localhost:8501
 
 AI & Big Data Student
 
-GitHub: [SanjogTamang](https://github.com/SanjogTamang)
+GitHub: [SanjogTamang](https://github.com/SanjogTamang) [Tapash Pradhan](https://github.com/Tapash36)
 
 ---
 
